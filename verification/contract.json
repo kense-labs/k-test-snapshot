@@ -1,0 +1,8 @@
+{
+  "scope": "逐字节比较文件快照，报告首个差异位置和两端长度。只有显式 update 才原子写回。",
+  "domain": "8 个差异位置及无差异样本与各前缀长度。",
+  "mutant": [
+    "    let n = min(a.len, b.len); for i in n { if a[i] != b[i] { return Difference { i, a.len, b.len }; } }",
+    "    let n = min(a.len, b.len); for i in n { if a[i] == b[i] { return Difference { i, a.len, b.len }; } }"
+  ]
+}
